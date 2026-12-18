@@ -1,0 +1,17 @@
+{
+  "name": "mkt-customer-survey-voc-mining",
+  "displayName": "Khảo sát tiếng nói khách hàng (VoC) và khai thác insight nội dung",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-customer-survey-voc-mining",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Khảo sát tiếng nói khách hàng (VoC) và khai thác insight nội dung - Thiết kế bảng hỏi khảo sát Tiếng nói khách hàng (Voice of Customer - VoC) | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-customer-survey-voc-mining cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-customer-survey-voc-mining"
+  ]
+}
